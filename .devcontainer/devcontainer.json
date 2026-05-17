@@ -1,0 +1,14 @@
+{
+  "name": "Windows VPS",
+  "image": "dockurr/windows:latest",
+  "runArgs": [
+    "--privileged",
+    "-p", "8006:8006",
+    "-p", "3389:3389"
+  ],
+  "customizations": {
+    "codespaces": {
+      "openFiles": ["README.md"]
+    }
+  }
+}
